@@ -1,0 +1,4 @@
+Flask>=3.0.0
+yt-dlp>=2025.1.15
+openai>=1.50.0
+python-dotenv>=1.0.1
