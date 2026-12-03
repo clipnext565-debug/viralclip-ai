@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViralClip AI</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<nav class="nav">
+<a class="brand" href="#">✦ ViralClip<span class="brand-ai">AI</span></a>
+<div class="nav-right">✦ AI CLIP STUDIO</div>
+</nav>
+
+<main>
+<section class="hero">
+
+<div class="eyebrow">✧ YOUR AI POWERED SHORTS EDITOR</div>
+
+<h1>One video.<br>
+<span>Many viral moments.</span></h1>
+
+<p class="sub">
+Paste a YouTube link. Let AI find the best moments
+and turn them into vertical clips ready for Shorts and Reels.
+</p>
+
+<div class="link-card">
+<div class="input-wrap">
+<span>↗</span>
+<input id="videoUrl" placeholder="Paste YouTube video URL here...">
+</div>
+
+<button id="goBtn" onclick="processVideo()">
+Find viral clips →
+</button>
+</div>
+
+<p class="hint">For videos you own or have permission to edit.</p>
+
+<div id="progress" class="progress hidden">
+<div class="spinner"></div>
+<div>
+<b id="progressTitle">Analyzing video...</b>
+<small id="progressText">Please wait...</small>
+</div>
+</div>
+
+<div id="error" class="error hidden"></div>
+
+</section>
+
+<section id="results" class="results hidden">
+<div class="section-head">
+<h2>Ready-to-edit clips</h2>
+<span id="clipCount"></span>
+</div>
+<div id="clipGrid" class="clip-grid"></div>
+</section>
+
+<section class="features">
+
+<div class="feature">
+<h3>🎯 AI Clip Detection</h3>
+<p>Find interesting moments automatically.</p>
+</div>
+
+<div class="feature">
+<h3>💬 Auto Captions</h3>
+<p>Automatic subtitle generation.</p>
+</div>
+
+<div class="feature">
+<h3>📱 9:16 Format</h3>
+<p>Perfect for Reels and Shorts.</p>
+</div>
+
+</section>
+</main>
+
+<footer>ViralClip AI • Create responsibly</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
